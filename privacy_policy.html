@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Prynto AI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #0A0A0F;
+            --surface: #12121A;
+            --surface-elevated: #1C1C2A;
+            --primary: #7C3AED;
+            --primary-light: #9D68F5;
+            --text-main: #FFFFFF;
+            --text-secondary: #9CA3AF;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            line-height: 1.6;
+            background-image: 
+                radial-gradient(circle at 15% 50%, rgba(124, 58, 237, 0.08), transparent 25%),
+                radial-gradient(circle at 85% 30%, rgba(157, 104, 245, 0.08), transparent 25%);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .logo-box {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, #1A237E, #7C3AED);
+            border-radius: 20px;
+            font-size: 32px;
+            font-weight: 800;
+            color: white;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 25px rgba(124, 58, 237, 0.3);
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            margin: 0 0 10px 0;
+            background: linear-gradient(to right, #FFFFFF, var(--primary-light));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .subtitle {
+            color: var(--text-secondary);
+            font-size: 1rem;
+        }
+
+        .card {
+            background: var(--surface);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 24px;
+            padding: 40px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+        }
+
+        h2 {
+            color: var(--primary-light);
+            font-size: 1.4rem;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            border-bottom: 1px solid var(--surface-elevated);
+            padding-bottom: 10px;
+        }
+
+        h2:first-of-type {
+            margin-top: 0;
+        }
+
+        p, li {
+            color: var(--text-secondary);
+            font-size: 1rem;
+            margin-bottom: 15px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .highlight {
+            color: var(--text-main);
+            font-weight: 600;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            border-top: 1px solid var(--surface-elevated);
+            padding-top: 20px;
+        }
+
+        a {
+            color: var(--primary-light);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: #FFFFFF;
+        }
+
+        @media (max-width: 600px) {
+            .card {
+                padding: 25px;
+            }
+            h1 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo-box">P</div>
+            <h1>Privacy Policy</h1>
+            <div class="subtitle">Prynto AI by Dev Tronex Studios<br>Last updated: April 2026</div>
+        </header>
+
+        <div class="card">
+            <h2>1. Introduction</h2>
+            <p>Welcome to <span class="highlight">Prynto AI</span>, developed by <span class="highlight">Dev Tronex Studios</span>. We respect your privacy and are committed to protecting it. This Privacy Policy explains how we collect, use, and safeguard your information when you use our mobile application.</p>
+
+            <h2>2. Information We Collect</h2>
+            <p>Prynto AI is designed with privacy in mind. We collect minimal information to provide our services:</p>
+            <ul>
+                <li><span class="highlight">Provided Text Prompts:</span> The raw text ideas you type into the app to be transformed.</li>
+                <li><span class="highlight">App Preferences:</span> Themes (Light/Dark mode) and Default Modes are stored locally on your device.</li>
+            </ul>
+
+            <h2>3. How We Use Your Information</h2>
+            <p>We use your provided text prompts exclusively for the purpose of generating enhanced AI prompts. To do this:</p>
+            <ul>
+                <li>Your text is sent securely via HTTPS to our trusted third-party Large Language Model (LLM) partner (e.g., DeepSeek) to process and return the enhanced output.</li>
+                <li><span class="highlight">We do NOT store your prompts on our own remote servers.</span></li>
+                <li>Your entire prompt history is saved <span class="highlight">locally</span> on your own device's internal storage (SQLite database). If you clear the app data or uninstall the app, your history is permanently deleted.</li>
+            </ul>
+
+            <h2>4. Third-Party Services</h2>
+            <p>The app relies on third-party APIs (LLMs) to perform prompt enhancement. These providers process the text to return the result but are strictly prohibited from using your private prompts to train their models without authorization, as per their enterprise API agreements.</p>
+
+            <h2>5. Data Security</h2>
+            <p>We implement strict security measures to ensure your data stays safe. All internet communications between Prynto AI and the API endpoints are encrypted using industry-standard HTTPS protocols.</p>
+
+            <h2>6. Children's Privacy</h2>
+            <p>Our application does not knowingly collect personally identifiable information from children under the age of 13. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us.</p>
+
+            <h2>7. Changes to This Privacy Policy</h2>
+            <p>We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Last updated" date.</p>
+
+            <h2>8. Contact Us</h2>
+            <p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at <a href="mailto:devtronex@gmail.com" class="highlight">devtronex@gmail.com</a>.</p>
+        </div>
+
+        <footer>
+            &copy; 2026 Dev Tronex Studios. All rights reserved.
+        </footer>
+    </div>
+
+</body>
+</html>
